@@ -181,6 +181,20 @@ Select `sharpapi/laravel-detect-ai-content` when Boost lists the packages it fou
 
 ---
 
+## Links
+
+Learn more about the [AI Content Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/ai-content-detector) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Spam Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/spam-detector)
+- [Paraphrase Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/paraphrase-text)
+- [Proofread & Grammar Checker API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/proofread-grammar-checker)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Support & Feedback
 
 For issues or suggestions, please:
